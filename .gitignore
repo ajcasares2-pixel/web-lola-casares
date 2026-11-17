@@ -1,0 +1,7 @@
+# Archivos temporales y comprimidos
+*.zip
+__pycache__/
+*.pyc
+
+# Vercel
+.vercel

@@ -1,0 +1,48 @@
+slug: contacto
+title: Contacto | Lola Casares, abogada de familia en Málaga
+description: Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Atención con cita previa y por videollamada.
+breadcrumb: Contacto
+order: 5
+priority: 0.8
+---
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Contacto</p>
+        <h1>Contacta con tu abogada de familia en Málaga</h1>
+        <p class="lead">Cuéntame tu situación sin compromiso. Te responderé lo antes posible.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Datos de contacto</h2>
+          <address class="contact-list contact-list-left">
+            <a href="tel:+34659689824"><span aria-hidden="true">📞</span> 659 68 98 24</a>
+            <a href="https://wa.me/34659689824" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> WhatsApp</a>
+            <a href="mailto:abogada@lolacasares.es"><span aria-hidden="true">✉️</span> abogada@lolacasares.es</a>
+          </address>
+          <p class="note">Málaga · Atención con cita previa y por videollamada</p>
+        </div>
+
+        <form class="form" id="form-contacto">
+          <h2>Escríbeme</h2>
+          <label>Nombre <input name="nombre" required autocomplete="name"></label>
+          <label>Teléfono <input name="telefono" type="tel" required autocomplete="tel"></label>
+          <label>Email <input name="email" type="email" autocomplete="email"></label>
+          <label>Cuéntame brevemente tu caso <textarea name="mensaje" rows="5" required></textarea></label>
+          <label class="check"><input type="checkbox" required> He leído y acepto la <a href="/privacidad.html">política de privacidad</a>.</label>
+          <button class="btn" type="submit">Enviar</button>
+          <p class="micro">Tus datos se tratan con total confidencialidad y secreto profesional.</p>
+        </form>
+      </div>
+    </section>
+    <script>
+      // PROVISIONAL: abre el correo del usuario. Al publicar se conectará a un servicio de formularios.
+      document.getElementById('form-contacto').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var f = new FormData(this);
+        var cuerpo = 'Nombre: ' + f.get('nombre') + '\nTeléfono: ' + f.get('telefono') + '\nEmail: ' + f.get('email') + '\n\n' + f.get('mensaje');
+        location.href = 'mailto:abogada@lolacasares.es?subject=' + encodeURIComponent('Consulta desde la web') + '&body=' + encodeURIComponent(cuerpo);
+      });
+    </script>
