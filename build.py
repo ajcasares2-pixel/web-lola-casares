@@ -161,7 +161,7 @@ def render(meta, body):
   <meta name="description" content="{meta["description"]}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Lola Casares">
-  <meta name="theme-color" content="#2f4a5c">
+  <meta name="theme-color" content="#1e3344">
   <link rel="canonical" href="{url}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
