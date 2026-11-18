@@ -149,7 +149,7 @@
     <div class="container nav">
       <a href="/" class="logo" aria-label="Lola Casares, Abogada - Inicio">Lola Casares<span>Abogada</span></a>
       <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" onclick="this.setAttribute('aria-expanded', document.body.classList.toggle('menu-open'))">☰</button>
-      <nav class="menu" id="menu-principal" aria-label="Menú principal">
+      <nav class="menu" id="menu-principal" aria-label="Menú principal" onclick="document.body.classList.remove('menu-open')">
         <a href="/#servicios">Servicios</a>
         <a href="/sobre-mi/">Sobre mí</a>
         <a href="/como-trabajo/">Cómo trabajo</a>
@@ -178,8 +178,8 @@
       </div>
     </section>
 
-    <!-- NAVEGACIÓN POR SITUACIONES VITALES -->
-    <section class="section" id="situaciones">
+    <!-- NAVEGACIÓN POR SITUACIONES VITALES / SERVICIOS -->
+    <section class="section" id="servicios">
       <div class="container">
         <div class="center narrow" style="margin: 0 auto 3rem;">
           <p class="eyebrow">Orientación inmediata</p>

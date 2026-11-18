@@ -184,7 +184,7 @@ def render(meta, body):
     <div class="container nav">
       <a href="/" class="logo" aria-label="Lola Casares, Abogada - Inicio">Lola Casares<span>Abogada</span></a>
       <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" onclick="this.setAttribute('aria-expanded', document.body.classList.toggle('menu-open'))">☰</button>
-      <nav class="menu" id="menu-principal" aria-label="Menú principal">
+      <nav class="menu" id="menu-principal" aria-label="Menú principal" onclick="document.body.classList.remove('menu-open')">
         {nav_html(slug)}
       </nav>
     </div>

@@ -42,7 +42,7 @@ a { color: var(--accent); }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin: 2rem 0; }
 .badge { font-size: .85rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: .8rem; }
 
-.section { padding: 5rem 0; }
+.section { padding: 5rem 0; scroll-margin-top: 85px; }
 .alt { background: var(--alt); }
 .section h2 { font-size: 2.5rem; margin-bottom: 1rem; }
 .section p + p { margin-top: 1rem; }
