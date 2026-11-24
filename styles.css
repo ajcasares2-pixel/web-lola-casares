@@ -22,6 +22,9 @@ a { color: var(--accent); }
 
 .header { position: sticky; top: 0; background: rgba(253,251,249,.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); z-index: 10; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand-logo { display: inline-flex; align-items: center; text-decoration: none; }
+.logo-header { height: 50px; width: auto; max-width: 210px; object-fit: contain; display: block; transition: opacity .2s; }
+.brand-logo:hover .logo-header { opacity: .9; }
 .logo { font-size: 1.7rem; font-weight: 600; text-decoration: none; }
 .logo span { display: block; font-family: 'Inter'; font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); margin-top: -6px; }
 .menu { display: flex; gap: 1.8rem; align-items: center; }
@@ -133,12 +136,15 @@ details p { margin-top: .7rem; color: var(--muted); }
 .footer { text-align: left; padding-top: 3rem; }
 .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
 .footer-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: #fff; }
+.footer-logo { height: 46px; width: auto; max-width: 180px; object-fit: contain; display: block; margin-bottom: .8rem; }
+.footer-desc { color: #c3ccd3; font-size: .88rem; line-height: 1.5; }
 .footer-title { color: #fff; font-weight: 600; margin-bottom: .5rem; }
 .footer ul { list-style: none; }
 .footer ul li { margin-bottom: .4rem; }
 .footer-legal { border-top: 1px solid #233442; margin-top: 2rem; padding-top: 1rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
 
 @media (max-width: 800px) {
+  .logo-header { height: 40px; max-width: 160px; }
   .contact-grid, .footer-grid { grid-template-columns: 1fr; }
 }
 

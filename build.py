@@ -45,6 +45,8 @@ ORG_GRAPH = [
         "@id": ORG_ID,
         "name": "Lola Casares · Abogada de Familia",
         "url": f"{SITE}/",
+        "logo": f"{SITE}/img/logo-full.png",
+        "image": f"{SITE}/img/logo-full.png",
         "telephone": PHONE,
         "email": EMAIL,
         "priceRange": "€€",
@@ -163,13 +165,19 @@ def render(meta, body):
   <meta name="author" content="Lola Casares">
   <meta name="theme-color" content="#1e3344">
   <link rel="canonical" href="{url}">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Lola Casares · Abogada de Familia">
   <meta property="og:title" content="{meta["title"]}">
   <meta property="og:description" content="{meta["description"]}">
   <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{SITE}/img/logo-full.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{SITE}/img/logo-full.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -182,7 +190,9 @@ def render(meta, body):
   <!-- Archivo generado por build.py a partir de src/pages. No editar directamente. -->
   <header class="header">
     <div class="container nav">
-      <a href="/" class="logo" aria-label="Lola Casares, Abogada - Inicio">Lola Casares<span>Abogada</span></a>
+      <a href="/" class="brand-logo" aria-label="Lola Casares, Abogada de Familia - Inicio">
+        <img src="/img/logo-horizontal.png" alt="Lola Casares · Abogada de Familia" class="logo-header" width="200" height="68">
+      </a>
       <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" onclick="this.setAttribute('aria-expanded', document.body.classList.toggle('menu-open'))">☰</button>
       <nav class="menu" id="menu-principal" aria-label="Menú principal" onclick="document.body.classList.remove('menu-open')">
         {nav_html(slug)}
@@ -197,8 +207,8 @@ def render(meta, body):
   <footer class="footer">
     <div class="container footer-grid">
       <div>
-        <p class="footer-brand">Lola Casares</p>
-        <p>Abogada de Familia en Málaga<br>Colegiada nº 6049 · ICAMálaga</p>
+        <img src="/img/logo-horizontal-light.png" alt="Lola Casares · Abogada de Familia" class="footer-logo" width="180" height="61">
+        <p class="footer-desc">Abogada de Familia en Málaga<br>Colegiada nº 6049 · ICAMálaga</p>
       </div>
       <div>
         <p class="footer-title">Servicios</p>
