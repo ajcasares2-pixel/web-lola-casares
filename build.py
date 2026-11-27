@@ -34,6 +34,7 @@ SERVICES = [
     ("/custodia-hijos-malaga/", "Custodia de los hijos"),
     ("/pension-alimentos-malaga/", "Pensión de alimentos"),
     ("/modificacion-medidas-malaga/", "Modificación de medidas"),
+    ("/testamentos-herencias-malaga/", "Testamentos y herencias"),
 ]
 
 ORG_ID = f"{SITE}/#despacho"
@@ -56,7 +57,7 @@ ORG_GRAPH = [
                        {"@type": "AdministrativeArea", "name": "Provincia de Málaga"}],
         "founder": {"@id": PERSON_ID},
         "knowsAbout": ["Derecho de Familia", "Divorcio", "Separación", "Custodia compartida",
-                       "Pensión de alimentos", "Modificación de medidas", "Derecho Civil", "Derecho Penal"],
+                       "Pensión de alimentos", "Modificación de medidas", "Testamentos", "Herencias", "Derecho Civil", "Derecho Penal"],
         "availableLanguage": "es",
     },
     {
@@ -216,7 +217,7 @@ def render(meta, body):
       </div>
       <div>
         <p class="footer-title">Contacto</p>
-        <p><a href="tel:{PHONE}">{PHONE_TXT}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br>Málaga · Cita previa</p>
+        <p><a href="tel:{PHONE}">{PHONE_TXT}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br>Málaga · Presencial o videollamada</p>
       </div>
     </div>
     <div class="container footer-legal">

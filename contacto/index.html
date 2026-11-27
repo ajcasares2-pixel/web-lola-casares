@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto | Lola Casares, abogada de familia en Málaga</title>
-  <meta name="description" content="Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Atención con cita previa y por videollamada.">
+  <meta name="description" content="Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Citas presenciales o por videollamada.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Lola Casares">
   <meta name="theme-color" content="#1e3344">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Lola Casares · Abogada de Familia">
   <meta property="og:title" content="Contacto | Lola Casares, abogada de familia en Málaga">
-  <meta property="og:description" content="Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Atención con cita previa y por videollamada.">
+  <meta property="og:description" content="Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Citas presenciales o por videollamada.">
   <meta property="og:url" content="https://lolacasares.es/contacto/">
   <meta property="og:image" content="https://lolacasares.es/img/logo-full.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -35,7 +35,7 @@
       "@id": "https://lolacasares.es/contacto/#webpage",
       "url": "https://lolacasares.es/contacto/",
       "name": "Contacto | Lola Casares, abogada de familia en Málaga",
-      "description": "Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Atención con cita previa y por videollamada.",
+      "description": "Contacta con Lola Casares, abogada de familia en Málaga. Teléfono y WhatsApp 659 68 98 24 o email. Citas presenciales o por videollamada.",
       "inLanguage": "es-ES",
       "isPartOf": {
         "@id": "https://lolacasares.es/#web"
@@ -87,8 +87,8 @@
 <section class="page-hero">
       <div class="container narrow">
         <p class="eyebrow">Contacto</p>
-        <h1>Contacta con tu abogada de familia en Málaga</h1>
-        <p class="lead">Cuéntame tu situación sin compromiso. Te responderé lo antes posible.</p>
+        <h1>Solicita tu primera consulta</h1>
+        <p class="lead">Escríbeme o llámame para concertar una primera consulta de valoración, presencial o por videollamada. Te responderé lo antes posible.</p>
       </div>
     </section>
 
@@ -101,17 +101,30 @@
             <a href="https://wa.me/34659689824" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> WhatsApp</a>
             <a href="mailto:abogada@lolacasares.es"><span aria-hidden="true">✉️</span> abogada@lolacasares.es</a>
           </address>
-          <p class="note">Málaga · Atención con cita previa y por videollamada</p>
+          <p class="note">Atención presencial (con cita previa) o por videollamada</p>
+
+          <div class="consulta-info" style="margin-top: 2rem;">
+            <p><strong>¿Cómo funciona la primera consulta?</strong></p>
+            <p>La primera consulta de valoración tiene un coste fijo que te indicamos al fijar la cita y que <strong>se descuenta íntegramente como pago a cuenta</strong> si finalmente llevamos tu caso.</p>
+            <p><strong>Forma de pago:</strong> si la cita es por <strong>videollamada</strong>, se abona previamente (Bizum o transferencia) para confirmar la reserva. Si es <strong>presencial</strong>, puedes abonarla antes o el mismo día en la propia cita.</p>
+          </div>
         </div>
 
         <form class="form" id="form-contacto">
-          <h2>Escríbeme</h2>
+          <h2>Reserva o consúltame</h2>
           <label>Nombre <input name="nombre" required autocomplete="name"></label>
           <label>Teléfono <input name="telefono" type="tel" required autocomplete="tel"></label>
           <label>Email <input name="email" type="email" autocomplete="email"></label>
+          <label>Modalidad preferida
+            <select name="modalidad">
+              <option value="Por decidir">Prefiero que me indiques</option>
+              <option value="Presencial">Cita presencial</option>
+              <option value="Videollamada">Por videollamada</option>
+            </select>
+          </label>
           <label>Cuéntame brevemente tu caso <textarea name="mensaje" rows="5" required></textarea></label>
           <label class="check"><input type="checkbox" required> He leído y acepto la <a href="/privacidad.html">política de privacidad</a>.</label>
-          <button class="btn" type="submit">Enviar</button>
+          <button class="btn" type="submit">Solicitar cita</button>
           <p class="micro">Tus datos se tratan con total confidencialidad y secreto profesional.</p>
         </form>
       </div>
@@ -121,8 +134,8 @@
       document.getElementById('form-contacto').addEventListener('submit', function (e) {
         e.preventDefault();
         var f = new FormData(this);
-        var cuerpo = 'Nombre: ' + f.get('nombre') + '\nTeléfono: ' + f.get('telefono') + '\nEmail: ' + f.get('email') + '\n\n' + f.get('mensaje');
-        location.href = 'mailto:abogada@lolacasares.es?subject=' + encodeURIComponent('Consulta desde la web') + '&body=' + encodeURIComponent(cuerpo);
+        var cuerpo = 'Nombre: ' + f.get('nombre') + '\nTeléfono: ' + f.get('telefono') + '\nEmail: ' + f.get('email') + '\nModalidad: ' + f.get('modalidad') + '\n\n' + f.get('mensaje');
+        location.href = 'mailto:abogada@lolacasares.es?subject=' + encodeURIComponent('Solicitud de consulta desde la web') + '&body=' + encodeURIComponent(cuerpo);
       });
     </script>
   </main>
@@ -135,11 +148,11 @@
       </div>
       <div>
         <p class="footer-title">Servicios</p>
-        <ul><li><a href="/abogada-divorcio-malaga/">Divorcio y separación</a></li><li><a href="/custodia-hijos-malaga/">Custodia de los hijos</a></li><li><a href="/pension-alimentos-malaga/">Pensión de alimentos</a></li><li><a href="/modificacion-medidas-malaga/">Modificación de medidas</a></li></ul>
+        <ul><li><a href="/abogada-divorcio-malaga/">Divorcio y separación</a></li><li><a href="/custodia-hijos-malaga/">Custodia de los hijos</a></li><li><a href="/pension-alimentos-malaga/">Pensión de alimentos</a></li><li><a href="/modificacion-medidas-malaga/">Modificación de medidas</a></li><li><a href="/testamentos-herencias-malaga/">Testamentos y herencias</a></li></ul>
       </div>
       <div>
         <p class="footer-title">Contacto</p>
-        <p><a href="tel:+34659689824">659 68 98 24</a><br><a href="mailto:abogada@lolacasares.es">abogada@lolacasares.es</a><br>Málaga · Cita previa</p>
+        <p><a href="tel:+34659689824">659 68 98 24</a><br><a href="mailto:abogada@lolacasares.es">abogada@lolacasares.es</a><br>Málaga · Presencial o videollamada</p>
       </div>
     </div>
     <div class="container footer-legal">

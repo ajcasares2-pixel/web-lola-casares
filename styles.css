@@ -129,8 +129,8 @@ details p { margin-top: .7rem; color: var(--muted); }
 .contact-list-left a:hover { border-color: var(--accent); color: var(--accent); }
 .form { background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.04); border: 1px solid var(--border); display: grid; gap: 1rem; }
 .form label { display: grid; gap: .3rem; font-weight: 500; font-size: .92rem; }
-.form input, .form textarea { font: inherit; padding: .75rem .9rem; border: 1px solid var(--border); border-radius: 4px; }
-.form input:focus, .form textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(216,102,41,.15); }
+.form input, .form textarea, .form select { font: inherit; padding: .75rem .9rem; border: 1px solid var(--border); border-radius: 4px; background: #fff; }
+.form input:focus, .form textarea:focus, .form select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(216,102,41,.15); }
 .form .check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; }
 .form .check input { margin-top: .35rem; }
 .form .micro { font-size: .8rem; color: var(--muted); }
@@ -157,7 +157,7 @@ details p { margin-top: .7rem; color: var(--muted); }
 .hero-trust span { display: inline-flex; align-items: center; gap: .35rem; font-weight: 500; }
 
 /* ---- Situaciones vitales (Anti-plantilla) ---- */
-.situaciones-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.6rem; }
+.situaciones-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.6rem; }
 .sit-card { background: #fff; border-radius: 12px; padding: 2rem; border: 1px solid var(--border); text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s, border-color .2s; position: relative; overflow: hidden; }
 .sit-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: transparent; transition: background .2s; }
 .sit-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,.07); border-color: var(--accent); }
@@ -183,6 +183,8 @@ details p { margin-top: .7rem; color: var(--muted); }
 .paso-badge { display: inline-flex; width: 42px; height: 42px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 1.2rem; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid var(--accent); }
 .consulta-paso h3 { font-size: 1.35rem; margin-bottom: .5rem; color: var(--primary); font-family: 'Cormorant Garamond', serif; }
 .consulta-paso p { font-size: .93rem; color: var(--muted); margin: 0; }
+.consulta-info { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 1.4rem 1.6rem; margin-top: 2rem; font-size: .95rem; color: var(--text); }
+.consulta-info p + p { margin-top: .7rem; }
 
 /* ---- Botón flotante WhatsApp ---- */
 .float-whatsapp { position: fixed; bottom: 24px; right: 24px; z-index: 99; background: #25d366; color: #fff; text-decoration: none; padding: .65rem 1.15rem .65rem .9rem; border-radius: 50px; display: inline-flex; align-items: center; gap: .55rem; font-weight: 600; font-size: .92rem; box-shadow: 0 6px 20px rgba(37,211,102,.4); transition: transform .2s, box-shadow .2s; }
