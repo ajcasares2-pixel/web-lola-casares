@@ -140,6 +140,12 @@ details p { margin-top: .7rem; color: var(--muted); }
 .footer-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: #fff; }
 .footer-logo { height: 64px; width: auto; max-width: 260px; object-fit: contain; display: block; margin-bottom: 1rem; }
 .footer-desc { color: #c3ccd3; font-size: .88rem; line-height: 1.5; }
+.footer-social { display: flex; gap: .65rem; margin-top: 1rem; }
+.footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.07); color: #c3ccd3; border: 1px solid rgba(255,255,255,.12); transition: background .2s, color .2s, border-color .2s; }
+.footer-social a:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.contact-social { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
+.contact-social a { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .9rem; border-radius: 30px; border: 1px solid var(--border); background: #fff; color: var(--primary); text-decoration: none; font-size: .88rem; font-weight: 500; transition: border-color .2s, color .2s; }
+.contact-social a:hover { border-color: var(--accent); color: var(--accent); }
 .footer-title { color: #fff; font-weight: 600; margin-bottom: .5rem; }
 .footer ul { list-style: none; }
 .footer ul li { margin-bottom: .4rem; }
