@@ -3,5 +3,15 @@
 __pycache__/
 *.pyc
 
+# Documentación interna y borradores locales (no públicos)
+docs/
+Fotoweb1.jpeg
+LogoLC-DEF.png
+Logotipo@1x.jpg
+WhatsApp Image*.jpeg
+logoLola1.jpeg
+logo link.jpg
+img/logo-original.jpg
+
 # Vercel
 .vercel
