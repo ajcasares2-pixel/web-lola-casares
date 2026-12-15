@@ -52,9 +52,11 @@ PERSON_ID = f"{SITE}/#lola"
 
 ORG_GRAPH = [
     {
-        "@type": "LegalService",
+        "@type": ["LegalService", "Attorney"],
         "@id": ORG_ID,
-        "name": "Lola Casares · Abogada de Familia",
+        "name": "Lola Casares · Abogada de Familia en Málaga",
+        "alternateName": "Despacho de Abogada de Familia Lola Casares",
+        "description": "Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo. Especialista en divorcios, separaciones, custodia compartida, pensión de alimentos, modificación de medidas, testamentos y herencias.",
         "url": f"{SITE}/",
         "logo": f"{SITE}/img/logo-full.png",
         "image": f"{SITE}/img/lola-casares-abogada-familia-malaga.jpg",
@@ -62,14 +64,41 @@ ORG_GRAPH = [
         "email": EMAIL,
         "priceRange": "€€",
         "address": {"@type": "PostalAddress", "addressLocality": "Málaga",
-                    "addressRegion": "Málaga", "addressCountry": "ES"},
-        "areaServed": [{"@type": "City", "name": "Málaga"},
-                       {"@type": "AdministrativeArea", "name": "Provincia de Málaga"}],
+                    "addressRegion": "Andalucía", "addressCountry": "ES"},
+        "geo": {"@type": "GeoCoordinates", "latitude": 36.7213, "longitude": -4.4214},
+        "areaServed": [
+            {"@type": "City", "name": "Málaga"},
+            {"@type": "AdministrativeArea", "name": "Provincia de Málaga"},
+            {"@type": "City", "name": "Torremolinos"},
+            {"@type": "City", "name": "Benalmádena"},
+            {"@type": "City", "name": "Fuengirola"},
+            {"@type": "City", "name": "Marbella"},
+            {"@type": "City", "name": "Estepona"},
+            {"@type": "City", "name": "Rincón de la Victoria"},
+            {"@type": "City", "name": "Vélez-Málaga"},
+            {"@type": "City", "name": "Antequera"},
+            {"@type": "City", "name": "Coín"},
+            {"@type": "City", "name": "Ronda"},
+        ],
         "founder": {"@id": PERSON_ID},
-        "knowsAbout": ["Derecho de Familia", "Coordinación de parentalidad", "Derecho sistémico",
-                       "Derecho colaborativo", "Divorcio", "Separación", "Custodia compartida",
-                       "Pensión de alimentos", "Modificación de medidas", "Testamentos", "Herencias", "Derecho Civil", "Derecho Penal"],
-        "availableLanguage": "es",
+        "knowsAbout": [
+            "Derecho de Familia", "Abogacía de Familia en Málaga", "Coordinación de parentalidad",
+            "Derecho sistémico", "Derecho colaborativo", "Divorcio de mutuo acuerdo",
+            "Divorcio contencioso", "Divorcio notarial", "Separación matrimonial",
+            "Ruptura de pareja de hecho", "Guarda y custodia compartida", "Régimen de visitas",
+            "Pensión de alimentos", "Pensión compensatoria", "Ejecución de sentencia por impago",
+            "Modificación de medidas", "Liquidación de gananciales", "Testamentos", "Herencias",
+            "Derecho Civil", "Derecho Penal Familiar",
+        ],
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Servicios de Derecho de Familia y Sucesiones en Málaga",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": t, "url": f"{SITE}{h}"}}
+                for h, t in SERVICES
+            ],
+        },
+        "availableLanguage": ["es"],
         "sameAs": SAME_AS,
     },
     {
@@ -77,11 +106,12 @@ ORG_GRAPH = [
         "@id": PERSON_ID,
         "name": "Lola Casares",
         "image": f"{SITE}/img/lola-casares-abogada-familia-malaga.jpg",
-        "jobTitle": "Abogada de familia, coordinadora de parentalidad formada en derecho sistémico y colaborativo",
+        "jobTitle": "Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo",
+        "identifier": "Colegiada nº 6049 ICAMálaga · AEAFA nº 1144",
         "url": f"{SITE}/sobre-mi/",
         "worksFor": {"@id": ORG_ID},
         "memberOf": [
-            {"@type": "Organization", "name": "Ilustre Colegio de Abogados de Málaga", "url": "https://www.icamalaga.es/"},
+            {"@type": "Organization", "name": "Ilustre Colegio de Abogados de Málaga (ICAMálaga)", "url": "https://www.icamalaga.es/"},
             {"@type": "Organization", "name": "Asociación Española de Abogados de Familia (AEAFA)", "url": "https://www.aeafa.es/"},
         ],
         "sameAs": SAME_AS,
@@ -118,7 +148,7 @@ def url_for(slug):
 def schema_for(meta, body):
     slug = meta.get("slug", "")
     url = url_for(slug)
-    graph = list(ORG_GRAPH) if not slug else []
+    graph = list(ORG_GRAPH)
     graph.append({
         "@type": "WebPage", "@id": f"{url}#webpage", "url": url,
         "name": meta["title"], "description": meta["description"],
@@ -129,13 +159,14 @@ def schema_for(meta, body):
         graph.append({
             "@type": "BreadcrumbList",
             "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Inicio", "item": f"{SITE}/"},
+                {"@type": "ListItem", "position": 1, "name": "Abogada de Familia en Málaga", "item": f"{SITE}/"},
                 {"@type": "ListItem", "position": 2, "name": meta.get("breadcrumb", meta["title"]), "item": url},
             ],
         })
     if meta.get("service"):
         graph.append({
             "@type": "Service", "name": meta["service"], "serviceType": meta["service"],
+            "description": meta["description"],
             "url": url, "provider": {"@id": ORG_ID},
             "areaServed": [{"@type": "City", "name": "Málaga"},
                        {"@type": "AdministrativeArea", "name": "Provincia de Málaga"}],
@@ -187,7 +218,11 @@ def render(meta, body):
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Lola Casares">
   <meta name="theme-color" content="#1e3344">
+  <meta name="geo.region" content="ES-MA">
+  <meta name="geo.placename" content="Málaga">
   <link rel="canonical" href="{url}">
+  <link rel="alternate" hreflang="es-ES" href="{url}">
+  <link rel="alternate" hreflang="x-default" href="{url}">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -204,6 +239,8 @@ def render(meta, body):
   <meta property="og:image:height" content="600">
   <meta property="og:image:alt" content="Lola Casares · Abogada de Familia en Málaga">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{meta["title"]}">
+  <meta name="twitter:description" content="{meta["description"]}">
   <meta name="twitter:image" content="{SITE}/img/og-lola-casares.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

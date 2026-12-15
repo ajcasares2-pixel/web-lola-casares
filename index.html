@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lola Casares | Abogada de Familia en Málaga</title>
-  <meta name="description" content="Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo. Divorcios, custodia y pensiones. Colegiada 6049.">
+  <title>Abogada de Familia en Málaga | Lola Casares · Divorcios y Custodia</title>
+  <meta name="description" content="Lola Casares, abogada de familia en Málaga (ICAMálaga 6049 · AEAFA). Divorcios, custodia compartida, pensión de alimentos y herencias. Cita presencial u online.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Lola Casares">
   <meta name="theme-color" content="#1e3344">
+  <meta name="geo.region" content="ES-MA">
+  <meta name="geo.placename" content="Málaga">
   <link rel="canonical" href="https://lolacasares.es/">
+  <link rel="alternate" hreflang="es-ES" href="https://lolacasares.es/">
+  <link rel="alternate" hreflang="x-default" href="https://lolacasares.es/">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -16,8 +20,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Lola Casares · Abogada de Familia">
-  <meta property="og:title" content="Lola Casares | Abogada de Familia en Málaga">
-  <meta property="og:description" content="Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo. Divorcios, custodia y pensiones. Colegiada 6049.">
+  <meta property="og:title" content="Abogada de Familia en Málaga | Lola Casares · Divorcios y Custodia">
+  <meta property="og:description" content="Lola Casares, abogada de familia en Málaga (ICAMálaga 6049 · AEAFA). Divorcios, custodia compartida, pensión de alimentos y herencias. Cita presencial u online.">
   <meta property="og:url" content="https://lolacasares.es/">
   <meta property="og:image" content="https://lolacasares.es/img/og-lola-casares-v2.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -25,6 +29,8 @@
   <meta property="og:image:height" content="600">
   <meta property="og:image:alt" content="Lola Casares · Abogada de Familia en Málaga">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abogada de Familia en Málaga | Lola Casares · Divorcios y Custodia">
+  <meta name="twitter:description" content="Lola Casares, abogada de familia en Málaga (ICAMálaga 6049 · AEAFA). Divorcios, custodia compartida, pensión de alimentos y herencias. Cita presencial u online.">
   <meta name="twitter:image" content="https://lolacasares.es/img/og-lola-casares.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,9 +41,14 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": [
+        "LegalService",
+        "Attorney"
+      ],
       "@id": "https://lolacasares.es/#despacho",
-      "name": "Lola Casares · Abogada de Familia",
+      "name": "Lola Casares · Abogada de Familia en Málaga",
+      "alternateName": "Despacho de Abogada de Familia Lola Casares",
+      "description": "Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo. Especialista en divorcios, separaciones, custodia compartida, pensión de alimentos, modificación de medidas, testamentos y herencias.",
       "url": "https://lolacasares.es/",
       "logo": "https://lolacasares.es/img/logo-full.png",
       "image": "https://lolacasares.es/img/lola-casares-abogada-familia-malaga.jpg",
@@ -47,8 +58,13 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Málaga",
-        "addressRegion": "Málaga",
+        "addressRegion": "Andalucía",
         "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.7213,
+        "longitude": -4.4214
       },
       "areaServed": [
         {
@@ -58,6 +74,46 @@
         {
           "@type": "AdministrativeArea",
           "name": "Provincia de Málaga"
+        },
+        {
+          "@type": "City",
+          "name": "Torremolinos"
+        },
+        {
+          "@type": "City",
+          "name": "Benalmádena"
+        },
+        {
+          "@type": "City",
+          "name": "Fuengirola"
+        },
+        {
+          "@type": "City",
+          "name": "Marbella"
+        },
+        {
+          "@type": "City",
+          "name": "Estepona"
+        },
+        {
+          "@type": "City",
+          "name": "Rincón de la Victoria"
+        },
+        {
+          "@type": "City",
+          "name": "Vélez-Málaga"
+        },
+        {
+          "@type": "City",
+          "name": "Antequera"
+        },
+        {
+          "@type": "City",
+          "name": "Coín"
+        },
+        {
+          "@type": "City",
+          "name": "Ronda"
         }
       ],
       "founder": {
@@ -65,20 +121,76 @@
       },
       "knowsAbout": [
         "Derecho de Familia",
+        "Abogacía de Familia en Málaga",
         "Coordinación de parentalidad",
         "Derecho sistémico",
         "Derecho colaborativo",
-        "Divorcio",
-        "Separación",
-        "Custodia compartida",
+        "Divorcio de mutuo acuerdo",
+        "Divorcio contencioso",
+        "Divorcio notarial",
+        "Separación matrimonial",
+        "Ruptura de pareja de hecho",
+        "Guarda y custodia compartida",
+        "Régimen de visitas",
         "Pensión de alimentos",
+        "Pensión compensatoria",
+        "Ejecución de sentencia por impago",
         "Modificación de medidas",
+        "Liquidación de gananciales",
         "Testamentos",
         "Herencias",
         "Derecho Civil",
-        "Derecho Penal"
+        "Derecho Penal Familiar"
       ],
-      "availableLanguage": "es",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Derecho de Familia y Sucesiones en Málaga",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Divorcio y separación",
+              "url": "https://lolacasares.es/abogada-divorcio-malaga/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custodia de los hijos",
+              "url": "https://lolacasares.es/custodia-hijos-malaga/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pensión de alimentos",
+              "url": "https://lolacasares.es/pension-alimentos-malaga/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Modificación de medidas",
+              "url": "https://lolacasares.es/modificacion-medidas-malaga/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Testamentos y herencias",
+              "url": "https://lolacasares.es/testamentos-herencias-malaga/"
+            }
+          }
+        ]
+      },
+      "availableLanguage": [
+        "es"
+      ],
       "sameAs": [
         "https://www.linkedin.com/in/lola-casares/",
         "https://x.com/lola_casares",
@@ -90,7 +202,8 @@
       "@id": "https://lolacasares.es/#lola",
       "name": "Lola Casares",
       "image": "https://lolacasares.es/img/lola-casares-abogada-familia-malaga.jpg",
-      "jobTitle": "Abogada de familia, coordinadora de parentalidad formada en derecho sistémico y colaborativo",
+      "jobTitle": "Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo",
+      "identifier": "Colegiada nº 6049 ICAMálaga · AEAFA nº 1144",
       "url": "https://lolacasares.es/sobre-mi/",
       "worksFor": {
         "@id": "https://lolacasares.es/#despacho"
@@ -98,7 +211,7 @@
       "memberOf": [
         {
           "@type": "Organization",
-          "name": "Ilustre Colegio de Abogados de Málaga",
+          "name": "Ilustre Colegio de Abogados de Málaga (ICAMálaga)",
           "url": "https://www.icamalaga.es/"
         },
         {
@@ -127,8 +240,8 @@
       "@type": "WebPage",
       "@id": "https://lolacasares.es/#webpage",
       "url": "https://lolacasares.es/",
-      "name": "Lola Casares | Abogada de Familia en Málaga",
-      "description": "Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo. Divorcios, custodia y pensiones. Colegiada 6049.",
+      "name": "Abogada de Familia en Málaga | Lola Casares · Divorcios y Custodia",
+      "description": "Lola Casares, abogada de familia en Málaga (ICAMálaga 6049 · AEAFA). Divorcios, custodia compartida, pensión de alimentos y herencias. Cita presencial u online.",
       "inLanguage": "es-ES",
       "isPartOf": {
         "@id": "https://lolacasares.es/#web"
@@ -142,10 +255,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "¿Cuánto tarda un divorcio de mutuo acuerdo frente a uno contencioso?",
+          "name": "¿Cuánto tarda un divorcio de mutuo acuerdo frente a uno contencioso en Málaga?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un divorcio de mutuo acuerdo suele resolverse en pocos meses según el juzgado. Un divorcio contencioso puede alargarse más de un año, con el consiguiente desgaste económico y personal. Por eso siempre exploramos primero la vía del acuerdo sólido."
+            "text": "Un divorcio de mutuo acuerdo suele resolverse en pocos meses según el juzgado (o en cuestión de días o semanas si cumple los requisitos para firmarse ante notario). Un divorcio contencioso en los juzgados puede superar el año, con mayor desgaste económico y emocional. Por eso siempre exploramos primero si es viable alcanzar un buen acuerdo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué ocurre si nos separamos con hijos pero no estamos casados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los derechos y deberes respecto a los hijos son exactamente los mismos que en un matrimonio. Se tramita un procedimiento de medidas paterno-filiales (de mutuo acuerdo o contencioso) para aprobar judicialmente el convenio regulador con la custodia, las visitas, el uso de la vivienda familiar y la pensión de alimentos."
           }
         },
         {
@@ -153,23 +274,31 @@
           "name": "¿Se puede conceder la custodia compartida si uno de los progenitores no está de acuerdo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. La ley y los tribunales priorizan el interés de los hijos menores. Si ambos progenitores tienen capacidad y disponibilidad, el juez puede fijar la custodia compartida aunque una de las partes se oponga."
+            "text": "Sí. Los Juzgados de Familia priorizan siempre el interés superior de los menores. Si ambos progenitores se han implicado en su cuidado, disponen de horarios compatibles y cercanía en Málaga, el juez puede establecer la custodia compartida aunque una de las partes se oponga."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Qué ocurre si mi expareja no paga la pensión de alimentos?",
+          "name": "¿Qué puedo hacer si mi expareja deja de pagar la pensión de alimentos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No tienes por qué esperar. Se puede solicitar inmediatamente al juzgado la ejecución de la sentencia con embargo de cuentas o nómina. Además, el impago continuado puede constituir un delito de abandono de familia."
+            "text": "No conviene dejar pasar los meses. Se puede presentar demanda de ejecución de sentencia solicitando el embargo de nómina, cuentas o devoluciones tributarias, además de reclamar los gastos extraordinarios debidos. El impago reiterado también puede ser constitutivo de delito de abandono de familia."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Puedo consultar contigo antes de tomar la decisión definitiva?",
+          "name": "¿Cuánto cuesta un abogado o abogada de familia en Málaga?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Por supuesto. De hecho, informarse antes de hablar con la otra parte o tomar decisiones apresuradas evita errores graves que luego son difíciles de corregir en convenio."
+            "text": "Los honorarios dependen de la complejidad del asunto (no requiere el mismo trabajo un mutuo acuerdo sin bienes que un contencioso con liquidación de gananciales). Tras valorar tu situación en la primera consulta —cuyo importe se descuenta íntegramente si llevas el caso conmigo—, te entrego siempre un presupuesto cerrado por escrito y con facilidades de pago fraccionado por fases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es recomendable consultar antes de comunicar la separación a mi pareja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, es el mejor momento. Informarte antes de dar pasos precipitados (como abandonar la vivienda familiar sin regular la situación o firmar borradores improvisados) te permite actuar con serenidad y proteger tanto a tus hijos como tus derechos patrimoniales."
           }
         }
       ]
@@ -199,9 +328,9 @@
   <main>
 <section id="inicio" class="hero">
       <div class="container hero-grid">
-        <p class="eyebrow hero-eyebrow">Lola Casares · Abogada de Familia en Málaga · Colegiada nº 6049 ICAMálaga</p>
+        <h1 class="eyebrow hero-eyebrow">Lola Casares · Abogada de Familia en Málaga · Colegiada nº 6049 ICAMálaga</h1>
         <div class="hero-content">
-          <h1>Tu familia cambia. Tus decisiones de hoy importan para siempre.</h1>
+          <p class="hero-headline">Tu familia cambia. Tus decisiones de hoy importan para siempre.</p>
           <p class="lead">Abogada de familia en Málaga, coordinadora de parentalidad formada en derecho sistémico y colaborativo. Rigor jurídico y soluciones pensadas para proteger lo que de verdad importa, especialmente a tus hijos.</p>
           <div class="hero-actions">
             <a href="/contacto/" class="btn">Solicitar una primera consulta</a>
@@ -230,44 +359,44 @@
       <div class="container">
         <div class="center narrow" style="margin: 0 auto 3rem;">
           <p class="eyebrow">Orientación inmediata</p>
-          <h2>¿En qué situación te encuentras hoy?</h2>
-          <p class="section-intro" style="margin-bottom: 0;">Cada historia familiar es distinta. Elige tu punto de partida para ver con claridad tus opciones legales y qué conviene hacer:</p>
+          <h2>Servicios de Derecho de Familia en Málaga: ¿en qué situación te encuentras?</h2>
+          <p class="section-intro" style="margin-bottom: 0;">Cada historia familiar es distinta. Elige tu punto de partida para ver con claridad tus opciones legales y qué pasos conviene dar primero:</p>
         </div>
 
         <div class="situaciones-grid">
           <a href="/abogada-divorcio-malaga/" class="sit-card">
             <div class="sit-tag">Punto de partida</div>
             <h3>«Estoy pensando en separarme y no sé por dónde empezar»</h3>
-            <p>Dudas sobre la vivienda familiar, las cuentas bancarias y qué pasos dar primero para no perjudicar tus derechos ni crear conflictos innecesarios.</p>
-            <span class="sit-link">Ver cómo enfocar el divorcio o separación →</span>
+            <p>Dudas sobre el uso de la vivienda familiar, las cuentas, la hipoteca y qué pasos dar primero en un divorcio de mutuo acuerdo o contencioso en Málaga.</p>
+            <span class="sit-link">Abogada de divorcio y separación en Málaga →</span>
           </a>
 
           <a href="/custodia-hijos-malaga/" class="sit-card">
             <div class="sit-tag">Los hijos primero</div>
             <h3>«Queremos acordar la custodia cuidando a nuestros hijos»</h3>
-            <p>Custodia compartida o exclusiva, reparto de días y gastos. Buscamos un convenio realista que funcione en vuestro día a día sin desgastar a los menores.</p>
-            <span class="sit-link">Ver opciones de custodia y visitas →</span>
+            <p>Custodia compartida o exclusiva, plan de parentalidad, visitas y gastos. Buscamos un convenio realista que funcione en vuestro día a día sin desgastar a los menores.</p>
+            <span class="sit-link">Custodia de hijos y régimen de visitas →</span>
           </a>
 
           <a href="/modificacion-medidas-malaga/" class="sit-card">
             <div class="sit-tag">Nuevas circunstancias</div>
             <h3>«El acuerdo que firmamos hace años ya no se ajusta a nuestra vida»</h3>
-            <p>Los hijos han crecido, han cambiado los ingresos o hay un cambio de residencia. Adaptamos legalmente las medidas a vuestra realidad actual.</p>
-            <span class="sit-link">Ver cómo modificar las medidas →</span>
+            <p>Los hijos han crecido, han cambiado los ingresos o hay un traslado de domicilio. Adaptamos legalmente la sentencia anterior a vuestra realidad actual.</p>
+            <span class="sit-link">Modificación de medidas en Málaga →</span>
           </a>
 
           <a href="/pension-alimentos-malaga/" class="sit-card">
             <div class="sit-tag">Economía y cumplimiento</div>
-            <h3>«Tengo problemas con el impago de la pensión o incumplimientos»</h3>
-            <p>Reclamación de mensualidades debidas, gastos extraordinarios o incumplimientos reiterados del régimen de visitas de forma rápida y efectiva.</p>
-            <span class="sit-link">Ver cómo reclamar o defenderte →</span>
+            <h3>«Tengo problemas con la pensión de alimentos o incumplimientos»</h3>
+            <p>Cálculo justo de la pensión, reclamación de mensualidades impagadas, gastos extraordinarios o ejecución judicial de sentencia de forma ágil y efectiva.</p>
+            <span class="sit-link">Pensión de alimentos y reclamación de impagos →</span>
           </a>
 
           <a href="/testamentos-herencias-malaga/" class="sit-card">
             <div class="sit-tag">Planificación y sucesiones</div>
             <h3>«Quiero hacer testamento para proteger a los míos o tramitar una herencia»</h3>
-            <p>Redacción y revisión de testamentos (especialmente tras un divorcio), designación de tutores para hijos menores y asesoramiento en herencias.</p>
-            <span class="sit-link">Ver asesoramiento en testamentos y herencias →</span>
+            <p>Redacción y revisión de testamentos (especialmente importante tras un divorcio), administración de bienes para hijos menores y tramitación de herencias en Málaga.</p>
+            <span class="sit-link">Testamentos y herencias en Málaga →</span>
           </a>
         </div>
       </div>
@@ -279,12 +408,12 @@
         <div class="enfoque-split">
           <div class="enfoque-text">
             <p class="eyebrow">Mi forma de ejercer</p>
-            <h2>Un conflicto familiar no es solo un trámite legal</h2>
-            <p>Cuando una familia atraviesa una ruptura, cada paso tiene un impacto jurídico, económico y emocional que perdura en el tiempo. Un acuerdo mal planteado hoy por prisas o por cansancio puede convertirse en una fuente constante de conflicto dentro de unos años.</p>
-            <p>Mi trabajo consiste en ayudarte a leer el escenario completo, entender tus opciones reales y sostener la estrategia más adecuada para tu caso, protegiendo siempre el lugar y el bienestar de los menores.</p>
-            <p>Busco el acuerdo cuando existe margen para el diálogo y defiendo tus derechos con solvencia y firmeza ante los tribunales cuando negociar no es viable.</p>
+            <h2>Especialista en Derecho de Familia: un conflicto familiar no es solo un trámite</h2>
+            <p>Cuando buscas un abogado o <strong>abogada de familia en Málaga</strong>, no solo necesitas a alguien que conozca la ley: necesitas criterio para anticipar cómo afectará cada cláusula a tu vida dentro de tres o cinco años. Un convenio firmado con prisas o por agotamiento suele convertirse pronto en nuevos procedimientos.</p>
+            <p>Como colegiada del ICAMálaga (nº 6049) y miembro de la <strong>Asociación Española de Abogados de Familia (AEAFA)</strong>, uno la especialización procesal con la coordinación de parentalidad y el derecho sistémico y colaborativo, poniendo siempre en el centro la estabilidad de los hijos menores.</p>
+            <p>Priorizo el acuerdo sólido cuando hay margen para dialogar y defiendo tus intereses con rigor técnico y firmeza ante los tribunales cuando negociar no es posible.</p>
             <p style="margin-top: 1.8rem;">
-              <a href="/sobre-mi/" class="link-more">Conoce más sobre mi trayectoria y enfoque</a>
+              <a href="/sobre-mi/" class="link-more">Conoce mi trayectoria y cómo entiendo la abogacía de familia</a>
             </p>
           </div>
 
@@ -292,22 +421,22 @@
             <div class="pilar-card">
               <div class="pilar-num">01</div>
               <div>
-                <h4>Mirada sistémica</h4>
-                <p>Analizamos las dinámicas familiares y las consecuencias futuras de cada decisión para que la solución sea duradera.</p>
+                <h4>Mirada sistémica y parentalidad</h4>
+                <p>Analizamos las dinámicas familiares y las consecuencias prácticas de cada decisión para que el acuerdo sea sostenible en el tiempo.</p>
               </div>
             </div>
             <div class="pilar-card">
               <div class="pilar-num">02</div>
               <div>
-                <h4>Acuerdos sostenibles</h4>
-                <p>Negociación y abogacía colaborativa para alcanzar pactos sólidos que no dinamiten los puentes entre progenitores.</p>
+                <h4>Acuerdos claros y cumplibles</h4>
+                <p>Negociación y abogacía colaborativa para redactar convenios reguladores detallados que eviten ambigüedades y protejan la relación con tus hijos.</p>
               </div>
             </div>
             <div class="pilar-card">
               <div class="pilar-num">03</div>
               <div>
-                <h4>Firmeza judicial con criterio</h4>
-                <p>Cuando la vía de mutuo acuerdo no es viable, defiendo tu posición con preparación técnica y determinación en el juzgado.</p>
+                <h4>Defensa judicial rigurosa</h4>
+                <p>Cuando el mutuo acuerdo no es viable, preparo a fondo la prueba y defiendo tu posición con determinación en los Juzgados de Familia.</p>
               </div>
             </div>
           </div>
@@ -315,13 +444,39 @@
       </div>
     </section>
 
+    <!-- CONTEXTO LOCAL MÁLAGA Y PROVINCIA -->
+    <section class="section" id="malaga">
+      <div class="container">
+        <div class="center narrow" style="margin: 0 auto 1rem;">
+          <p class="eyebrow">Ámbito de actuación</p>
+          <h2>Atención jurídica familiar en Málaga capital y provincia</h2>
+          <p class="section-intro" style="margin-bottom: 0;">Llevo personalmente tu asunto de principio a fin, combinando la cercanía del trato directo en Málaga con todas las facilidades digitales cuando las necesitas.</p>
+        </div>
+
+        <div class="local-grid">
+          <div class="local-card">
+            <h3>Juzgados de Familia y Notarías de Málaga</h3>
+            <p>Tramito procedimientos de familia ante los Juzgados de Familia de Málaga (Ciudad de la Justicia), así como divorcios de mutuo acuerdo y escrituras de testamento o herencia ante notarías de Málaga.</p>
+          </div>
+          <div class="local-card">
+            <h3>Matrimonios y parejas de hecho con hijos</h3>
+            <p>Tanto si estáis casados como si sois pareja no casada con hijos en común (medidas paterno-filiales), regulamos la guarda y custodia, el uso de la vivienda y la pensión de alimentos con plenas garantías legales.</p>
+          </div>
+          <div class="local-card">
+            <h3>Partidos judiciales de la provincia y cita online</h3>
+            <p>Atiendo consultas presenciales en Málaga (con cita previa) y por videollamada, interviniendo también en los partidos judiciales de Torremolinos, Fuengirola, Marbella, Estepona, Vélez-Málaga, Coín, Antequera y Ronda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- QUÉ PASA EN LA PRIMERA CONSULTA (QUITAR EL MIEDO) -->
-    <section class="section" id="primera-consulta">
+    <section class="section alt" id="primera-consulta">
       <div class="container narrow">
         <div class="center" style="margin-bottom: 3rem;">
           <p class="eyebrow">Primera consulta de valoración</p>
           <h2>¿Qué ocurre en nuestra primera consulta?</h2>
-          <p class="section-intro" style="margin-bottom: 0;">Pedir una consulta no te obliga a iniciar ningún procedimiento judicial, pero sí te da la tranquilidad de saber exactamente dónde estás:</p>
+          <p class="section-intro" style="margin-bottom: 0;">Pedir asesoramiento no te obliga a iniciar ningún procedimiento judicial, pero sí te da la tranquilidad de decidir con información real:</p>
         </div>
 
         <div class="consulta-pasos">
@@ -329,21 +484,21 @@
             <span class="paso-badge">1</span>
             <div>
               <h3>Escucha tranquila y confidencial</h3>
-              <p>Me cuentas tu situación sin prisas. Todo lo que hablemos está protegido bajo el más estricto secreto profesional.</p>
+              <p>Me cuentas tu situación sin prisas. Todo lo que hablemos queda protegido bajo estricto secreto profesional.</p>
             </div>
           </div>
           <div class="consulta-paso">
             <span class="paso-badge">2</span>
             <div>
               <h3>Diagnóstico legal realista</h3>
-              <p>Analizamos tus opciones reales, qué dice la ley en tu caso concreto, qué plazos esperar y qué errores conviene evitar desde ya.</p>
+              <p>Analizamos tus opciones reales, qué criterios siguen los juzgados en tu caso concreto, qué plazos esperar y qué errores evitar desde hoy.</p>
             </div>
           </div>
           <div class="consulta-paso">
             <span class="paso-badge">3</span>
             <div>
-              <h3>Hoja de ruta clara para decidir</h3>
-              <p>Te vas con las ideas ordenadas, sabiendo qué camino te conviene y con un presupuesto por escrito si decides que te acompañe.</p>
+              <h3>Hoja de ruta y presupuesto cerrado</h3>
+              <p>Sales con las ideas claras, sabiendo qué pasos te convienen y con una hoja de encargo y presupuesto por escrito si decides que te acompañe.</p>
             </div>
           </div>
         </div>
@@ -355,41 +510,51 @@
 
         <div class="center" style="margin-top: 2.5rem;">
           <a href="/contacto/" class="btn">Reservar mi primera consulta</a>
-          <p class="note" style="margin-top: 1rem;">Atención presencial en Málaga o por videollamada.</p>
+          <p class="note" style="margin-top: 1rem;">Trato directo con Lola Casares · <a href="/como-trabajo/">Ver cómo trabajo paso a paso</a></p>
         </div>
       </div>
     </section>
 
     <!-- DUDAS HABITUALES / FAQ RÁPIDA -->
-    <section class="section alt" id="faq-home">
+    <section class="section" id="faq-home">
       <div class="container narrow">
         <div class="center" style="margin-bottom: 2.5rem;">
           <p class="eyebrow">Dudas frecuentes</p>
-          <h2>Respuestas claras a preguntas reales</h2>
+          <h2>Preguntas frecuentes sobre divorcio y Derecho de Familia en Málaga</h2>
         </div>
 
         <details>
-          <summary>¿Cuánto tarda un divorcio de mutuo acuerdo frente a uno contencioso?</summary>
-          <p>Un divorcio de mutuo acuerdo suele resolverse en pocos meses según el juzgado. Un divorcio contencioso puede alargarse más de un año, con el consiguiente desgaste económico y personal. Por eso siempre exploramos primero la vía del acuerdo sólido.</p>
+          <summary>¿Cuánto tarda un divorcio de mutuo acuerdo frente a uno contencioso en Málaga?</summary>
+          <p>Un divorcio de mutuo acuerdo suele resolverse en pocos meses según el juzgado (o en cuestión de días o semanas si cumple los requisitos para firmarse ante notario). Un divorcio contencioso en los juzgados puede superar el año, con mayor desgaste económico y emocional. Por eso siempre exploramos primero si es viable alcanzar un buen acuerdo.</p>
+        </details>
+
+        <details>
+          <summary>¿Qué ocurre si nos separamos con hijos pero no estamos casados?</summary>
+          <p>Los derechos y deberes respecto a los hijos son exactamente los mismos que en un matrimonio. Se tramita un procedimiento de medidas paterno-filiales (de mutuo acuerdo o contencioso) para aprobar judicialmente el convenio regulador con la custodia, las visitas, el uso de la vivienda familiar y la pensión de alimentos.</p>
         </details>
 
         <details>
           <summary>¿Se puede conceder la custodia compartida si uno de los progenitores no está de acuerdo?</summary>
-          <p>Sí. La ley y los tribunales priorizan el interés de los hijos menores. Si ambos progenitores tienen capacidad y disponibilidad, el juez puede fijar la custodia compartida aunque una de las partes se oponga.</p>
+          <p>Sí. Los Juzgados de Familia priorizan siempre el interés superior de los menores. Si ambos progenitores se han implicado en su cuidado, disponen de horarios compatibles y cercanía en Málaga, el juez puede establecer la custodia compartida aunque una de las partes se oponga.</p>
         </details>
 
         <details>
-          <summary>¿Qué ocurre si mi expareja no paga la pensión de alimentos?</summary>
-          <p>No tienes por qué esperar. Se puede solicitar inmediatamente al juzgado la ejecución de la sentencia con embargo de cuentas o nómina. Además, el impago continuado puede constituir un delito de abandono de familia.</p>
+          <summary>¿Qué puedo hacer si mi expareja deja de pagar la pensión de alimentos?</summary>
+          <p>No conviene dejar pasar los meses. Se puede presentar demanda de ejecución de sentencia solicitando el embargo de nómina, cuentas o devoluciones tributarias, además de reclamar los gastos extraordinarios debidos. El impago reiterado también puede ser constitutivo de delito de abandono de familia.</p>
         </details>
 
         <details>
-          <summary>¿Puedo consultar contigo antes de tomar la decisión definitiva?</summary>
-          <p>Por supuesto. De hecho, informarse antes de hablar con la otra parte o tomar decisiones apresuradas evita errores graves que luego son difíciles de corregir en convenio.</p>
+          <summary>¿Cuánto cuesta un abogado o abogada de familia en Málaga?</summary>
+          <p>Los honorarios dependen de la complejidad del asunto (no requiere el mismo trabajo un mutuo acuerdo sin bienes que un contencioso con liquidación de gananciales). Tras valorar tu situación en la primera consulta —cuyo importe se descuenta íntegramente si llevas el caso conmigo—, te entrego siempre un presupuesto cerrado por escrito y con facilidades de pago fraccionado por fases.</p>
+        </details>
+
+        <details>
+          <summary>¿Es recomendable consultar antes de comunicar la separación a mi pareja?</summary>
+          <p>Sí, es el mejor momento. Informarte antes de dar pasos precipitados (como abandonar la vivienda familiar sin regular la situación o firmar borradores improvisados) te permite actuar con serenidad y proteger tanto a tus hijos como tus derechos patrimoniales.</p>
         </details>
 
         <div class="center" style="margin-top: 2rem;">
-          <a href="/preguntas-frecuentes/" class="link-more">Ver todas las preguntas frecuentes sobre divorcio y custodia</a>
+          <a href="/preguntas-frecuentes/" class="link-more">Ver todas las preguntas frecuentes sobre divorcio, custodia y pensiones</a>
         </div>
       </div>
     </section>
@@ -399,7 +564,7 @@
       <div class="container narrow center">
         <p class="eyebrow" style="color: #ffb88c;">Hablemos</p>
         <h2>Hablemos de tu situación con total tranquilidad</h2>
-        <p style="max-width: 580px; margin: 0 auto 2rem; color: #e1ebf2;">Cuéntame qué está ocurriendo y valoramos juntos qué camino es el más beneficioso para ti y para tu familia.</p>
+        <p style="max-width: 580px; margin: 0 auto 2rem; color: #e1ebf2;">Cuéntame qué está ocurriendo y valoramos juntos qué camino es el más seguro para ti y para tu familia, en Málaga o por videollamada.</p>
         <address class="contact-list">
           <a href="tel:+34659689824"><span aria-hidden="true">📞</span> Llamar: 659 68 98 24</a>
           <a href="https://wa.me/34659689824" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> Escribir por WhatsApp</a>

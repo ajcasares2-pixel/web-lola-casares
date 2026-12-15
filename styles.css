@@ -40,7 +40,8 @@ a { color: var(--accent); }
 
 .hero { padding: 2.25rem 0 4rem; background: linear-gradient(135deg, #fdfbf9 0%, #f6ecdf 100%); }
 .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .2em; font-weight: 600; font-size: .85rem; }
-.hero h1 { font-size: clamp(2.3rem, 4.4vw, 3.65rem); line-height: 1.1; margin: 0 0 1rem; max-width: 680px; }
+.hero h1, .hero-headline { font-family: 'Cormorant Garamond', serif; color: var(--primary); font-weight: 600; font-size: clamp(2.3rem, 4.4vw, 3.65rem); line-height: 1.1; margin: 0 0 1rem; max-width: 680px; }
+.hero h1.hero-eyebrow { font-family: 'Inter', sans-serif; color: var(--accent); text-transform: uppercase; letter-spacing: .2em; font-weight: 600; font-size: .85rem; line-height: 1.7; margin: 0; }
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 620px; }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin: 2rem 0; }
 .badge { font-size: .85rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: .8rem; }
@@ -207,6 +208,12 @@ details p { margin-top: .7rem; color: var(--muted); }
 .consulta-paso p { font-size: .93rem; color: var(--muted); margin: 0; }
 .consulta-info { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 1.4rem 1.6rem; margin-top: 2rem; font-size: .95rem; color: var(--text); }
 .consulta-info p + p { margin-top: .7rem; }
+
+/* ---- Bloques SEO Local Málaga ---- */
+.local-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.6rem; margin-top: 2rem; }
+.local-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1.7rem; }
+.local-card h3 { font-size: 1.35rem; margin-bottom: .6rem; color: var(--primary); }
+.local-card p { font-size: .94rem; color: var(--muted); line-height: 1.6; }
 
 /* ---- Botón flotante WhatsApp ---- */
 .float-whatsapp { position: fixed; bottom: 24px; right: 24px; z-index: 99; background: #25d366; color: #fff; text-decoration: none; padding: .65rem 1.15rem .65rem .9rem; border-radius: 50px; display: inline-flex; align-items: center; gap: .55rem; font-weight: 600; font-size: .92rem; box-shadow: 0 6px 20px rgba(37,211,102,.4); transition: transform .2s, box-shadow .2s; }
